@@ -112,9 +112,15 @@ anas@arfeen:~ $ tree --level 2 ~/projects/
 │   └── Custom simulation environment engineered using MVC architecture
 ├── 🎵 musical-term [Python | Curses]
 │   └── Aesthetic terminal music player tailored for command-line workflows
-├── 📶 campus-signal-mapper [HTML | JavaScript | CSS]
-│   ├── Crowd-sourced cell carrier performance mapping for VIT Chennai
-│   └── Interactive frontend with dynamic heatmap generation
+├── 📶 campus-signal-mapper [JavaScript | Cloudflare Workers | MapLibre]
+│   ├── Crowd-sourced mobile speeds for every building at VIT Chennai
+│   └── 3D campus map that still opens with no signal
+├── 📖 lumen-learn [TypeScript | React | Node.js]
+│   └── Adaptive literacy game for dyslexic learners
+├── 🌐 wikirace [JavaScript | Python]
+│   └── Race a friend or an AI bot from one Wikipedia article to another
+├── 🔤 ascii_cam [JavaScript | Python]
+│   └── Turns a camera or picture into text, in the browser or terminal
 ├── 🎭 celeb-classifier [Python | PyTorch | ResNet50]
 │   └── AI-powered facial similarity matching app (GNU GPL v3)
 └── 🐍 snake-ai [Python | Pygame]
@@ -127,15 +133,21 @@ anas@arfeen:~ $ tree --level 2 ~/projects/
     *   Engineered a reinforcement learning agent utilizing Proximal Policy Optimization (PPO) for autonomous navigation.
     *   Implemented curriculum learning strategies to train the agent on increasingly complex warehouse layouts.
     *   Developed a custom environment simulation and rendering system using MVC architecture from the ground up.
-*   **🎵 MusicalTerm**
+*   **🎵 [MusicalTerm](https://github.com/Anasarfeen123/MusicalTerm)**
     *   Developed an aesthetic terminal-based music player tailored for command-line focused workflows.
-*   **📶 Campus Signal Mapper**
-    *   Built a crowd-sourced visualization tool to map mobile carrier performance across the VIT Chennai campus.
-    *   Developed an interactive frontend for real-time signal data collection and dynamic heatmap generation.
-*   **🎭 Celeb Classifier**
-    *   Architected an AI-powered web application using ResNet50 for high-accuracy facial similarity matching.
+*   **📶 [Campus Signal Mapper](https://github.com/Anasarfeen123/campus-signal-mapper)** ([open it](https://vitc-signal-map.mobius-api-monitor.workers.dev))
+    *   Shows which SIM works best in each building at VIT Chennai, using speed tests from students.
+    *   Runs on Cloudflare Workers with a 3D campus map, and saves the building but never an exact location.
+*   **📖 [Lumen](https://github.com/Anasarfeen123/lumen-learn)** ([open it](https://lumen-learn.onrender.com))
+    *   A literacy game for dyslexic learners that adapts as they play, with every word read aloud and no timers.
+*   **🌐 [Wikirace](https://github.com/Anasarfeen123/Wikirace)** ([play it](https://anasarfeen123.github.io/Wikirace/))
+    *   Get from one Wikipedia article to another by clicking links, against the clock, a friend or an AI bot.
+*   **🔤 [ascii_cam](https://github.com/Anasarfeen123/ascii_cam)** ([try it](https://anasarfeen123.github.io/ascii_cam/))
+    *   Turns your camera or any picture into text without uploading it.
+*   **🎭 [Celeb Classifier](https://github.com/Anasarfeen123/Celeb_Classifier)** ([try it](https://celebritylookalike.streamlit.app/))
+    *   Built a web app that finds your closest celebrity lookalikes using ResNet50.
     *   Open-sourced the project under GNU GPL v3 to encourage community contributions and transparency.
-*   **🐍 Snake - AI Edition**
+*   **🐍 [Snake, AI edition](https://github.com/Anasarfeen123/snake)**
     *   Reconstructed the classic Snake game featuring an automated bot driven by Greedy and A* search algorithms.
     *   Improved pathfinding efficiency for real-time decision-making in dynamic environments.
 
