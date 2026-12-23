@@ -1,181 +1,101 @@
-<img src="Profile.png" align="right" width="340" style="border-radius: 12px; margin-left: 25px; margin-bottom: 20px;" alt="Anas's ASCII Cat"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Anas Arfeen. I build things that make their own decisions. Beside the name, a portrait made of text characters.">
+</picture>
 
-# ⚡ Anas Arfeen
+I'm a computer science student at VIT Chennai and AI/ML Co-Lead at the Microsoft Innovations Club. I work on reinforcement learning, language models and computer vision, plus the apps and desktop tools around them. I wrote my first code at 12.
 
-> AI/ML Co-Lead @ Microsoft Innovations Club | Systems & Reinforcement Learning Enthusiast | Linux Customizer
+**[Portfolio](https://www.anasarfeen.dev)** · **[LinkedIn](https://www.linkedin.com/in/anas-arfeen-b94870366/)** · **[Email](mailto:codecrusader07@gmail.com)**
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=50FA7B&center=false&vCenter=true&width=450&lines=echo+%22Hello%2C+World!%22;neofetch+--user+anas;pip+install+pytorch;overengineer+--responsibly" alt="Typing SVG" />
-</p>
+## Selected work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-arfeen-b94870366/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Codecrusader07@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Anasarfeen123&style=flat-square&color=bd93f9)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Anasarfeen123/lumen"><img src="assets/projects/lumen.jpg" width="100%" alt="The Lumen desktop with tiled windows under a floating glass bar"></a>
+<h3><a href="https://github.com/Anasarfeen123/lumen">Lumen</a></h3>
+A full desktop for Hyprland, with a Dynamic Island, a lock screen with Face ID, and an assistant that can run entirely on your machine.
+<br><br><sub>QML · Python · Shell · <a href="https://anasarfeen123.github.io/lumen/showcase/">See it</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Anasarfeen123/MOBIUS"><img src="assets/projects/mobius.jpg" width="100%" alt="The MOBIUS homepage, with a line drawing of a car"></a>
+<h3><a href="https://github.com/Anasarfeen123/MOBIUS">MOBIUS</a></h3>
+Compares the lifetime footprint of Indian vehicles, with every number traced to its source. A team entry for Techfest 2026-27.
+<br><br><sub>Python · TypeScript · <a href="https://mobius-web-726v.onrender.com">Open it</a></sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Anasarfeen123/os-plays"><img src="assets/projects/os-plays.jpg" width="100%" alt="A car park where four waiting cars show a deadlock"></a>
+<h3><a href="https://github.com/Anasarfeen123/os-plays">OS Plays</a></h3>
+Operating systems you can walk into: deadlock is a car park, memory is a warehouse. Runs on Meta Quest, Android and in the browser.
+<br><br><sub>C# · Unity · <a href="https://anasarfeen123.github.io/os-plays/">Play it</a></sub>
+</td>
+<td valign="top">
+<a href="https://github.com/Anasarfeen123/campus-signal-mapper"><img src="assets/projects/signal-map.jpg" width="100%" alt="A 3D campus map with buildings coloured by mobile speed"></a>
+<h3><a href="https://github.com/Anasarfeen123/campus-signal-mapper">Campus signal map</a></h3>
+Which SIM works in your building? Mobile speeds measured by students across VIT Chennai, on a 3D map that works offline.
+<br><br><sub>JavaScript · Cloudflare Workers · <a href="https://vitc-signal-map.mobius-api-monitor.workers.dev/">Open the map</a></sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/AmazeContinuityProjects/AmazeCC"><img src="assets/projects/amazecc.jpg" width="100%" alt="The AmazeCC homepage: Your entire VIT life, one dashboard"></a>
+<h3><a href="https://github.com/AmazeContinuityProjects/AmazeCC">AmazeCC</a></h3>
+Attendance, marks, hostel and library in one dashboard for VIT students. I'm a core contributor on the team that builds it.
+<br><br><sub>TypeScript · Next.js · PostgreSQL · <a href="https://amazecc.com">Open it</a></sub>
+</td>
+<td valign="top">
+<a href="https://github.com/Anasarfeen123/lumen-learn"><img src="assets/projects/lumen-learn.jpg" width="100%" alt="The Lumen Learn homepage, with Lumo the firefly reading on a stack of books"></a>
+<h3><a href="https://github.com/Anasarfeen123/lumen-learn">Lumen Learn</a></h3>
+A reading and spelling game for dyslexic learners that adapts as they play. No timers, and every word can be read aloud.
+<br><br><sub>TypeScript · React · <a href="https://lumen-learn.onrender.com">Play it</a></sub>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Anasarfeen123/MusicalTerm"><img src="assets/projects/musicalterm.jpg" width="100%" alt="MusicalTerm playing a song, with its album cover and an equaliser"></a>
+<h3><a href="https://github.com/Anasarfeen123/MusicalTerm">MusicalTerm</a></h3>
+A music player that lives in your terminal, with album covers, lyrics in time with the song, and a dancer who follows the beat.
+<br><br><sub>Python · <code>pipx install musicalterm</code> · <a href="https://anasarfeen123.github.io/MusicalTerm/">Try the demo</a></sub>
+</td>
+<td valign="top">
+<a href="https://github.com/Anasarfeen123/poke-ai"><img src="assets/projects/rival-battle.jpg" width="100%" alt="A Pokémon battle against Blue, who is taunting the player"></a>
+<h3><a href="https://github.com/Anasarfeen123/poke-ai">Rival Battle</a></h3>
+Battle Blue, a Pokémon rival who plans his own moves and trash-talks you with help from a language model.
+<br><br><sub>JavaScript · Workers AI · <a href="https://rival-battle.mobius-api-monitor.workers.dev">Battle him</a></sub>
+</td>
+</tr>
+</table>
 
-### 🖥️ System Info
+## More to try in your browser
 
-```bash
-anas@arfeen
------------
-OS: Arch Linux x86_64
-Host: VIT Chennai (B.Tech CSE '29)
-Kernel: Reinforcement Learning v2.6.0
-Uptime: Coding since age 12 (8+ years)
-Shell: zsh + tmux + neovim
-Editor: Neovim (lazy.nvim)
-AI/ML: PyTorch, RL (PPO, SAC), SB3
-Systems: C/C++, Linux kernel optimization
-Philosophy: Overengineer responsibly.
-```
+| Project | What it does |
+|---|---|
+| **[Wikirace](https://anasarfeen123.github.io/Wikirace/)** | Get from one Wikipedia article to another by clicking links, against a friend or a bot. [Code](https://github.com/Anasarfeen123/Wikirace) |
+| **[Arcade](https://anasarfeen123.github.io/arcade/)** | Snake, Tetris, Brick Breaker and the Game of Life. They play themselves until you take over. [Code](https://github.com/Anasarfeen123/arcade) |
+| **[Marble Universe](https://anasarfeen123.github.io/py_solar_sys/)** | The real solar system, until you throw stars and black holes at it. [Code](https://github.com/Anasarfeen123/py_solar_sys) |
+| **[ASCII Cam](https://anasarfeen123.github.io/ascii_cam/)** | Turns your camera or any picture into text. [Code](https://github.com/Anasarfeen123/ascii_cam) |
+| **[Celebrity Lookalike](https://anasarfeen123.github.io/Celeb_Classifier/)** | Which of 142 film stars do you look most like? Your photo stays on your device. [Code](https://github.com/Anasarfeen123/Celeb_Classifier) |
+| **[Pull Quote](https://anasarfeen123.github.io/Movie_prediction_AI/)** | Reads a film review and shows which words made it good or bad. [Code](https://github.com/Anasarfeen123/Movie_prediction_AI) |
+| **[Collego](https://anasarfeen123.github.io/collego/)** | Enter your entrance exam rank and see which colleges it could get you. [Code](https://github.com/Anasarfeen123/collego) |
+| **[Triage Tag](https://symptom-checker-five.vercel.app)** | A symptom checker that looks for emergencies first. A student project, not medical advice. [Code](https://github.com/Anasarfeen123/triage-tag) |
+| **[Smart Solar Panel](https://anasarfeen123.github.io/Smart-Solar-Panel/)** | Simulates an Arduino panel that follows the sun without light sensors. [Code](https://github.com/Anasarfeen123/Smart-Solar-Panel) |
 
-<br clear="right"/>
+## Activity
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anasarfeen123/Anasarfeen123/output/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/Anasarfeen123/Anasarfeen123/output/activity-light.svg" width="100%" alt="My GitHub contributions over the last year, drawn with text characters">
+</picture>
 
-### 👤 About Me
+## Background
 
-I'm a Computer Science undergraduate at **VIT Chennai** building things that *think* since before high school. I wrote my first line of code at age 12, and since then I've been hooked on artificial intelligence, reinforcement learning, and the low-level systems that power them. 
+- **Microsoft Innovations Club, VIT Chennai:** AI/ML Co-Lead since 2026, member from 2025. I run workshops, mentor students and built the club's [AI/ML learning hub](https://github.com/Anasarfeen123/AI_Hub).
+- **Hack Club, VIT Chennai:** AI/ML member since 2025.
+- **Linux User Group, VIT Chennai:** technical member, 2025 to 2026.
+- **B.Tech in Computer Science and Engineering**, VIT Chennai, 2025 to 2029.
 
-My personal philosophy: **love what you do... and overengineer it responsibly.**
+**Mostly working with** Python, TypeScript, JavaScript, C++, C#, QML, PyTorch, Stable-Baselines3, Next.js, Unity and Linux.
 
----
-
-### 🎓 Education
-
-*   **Vellore Institute of Technology (VIT), Chennai**
-    *   **B.Tech in Computer Science Engineering** *(2025 – 2029)*
-*   **High School (CBSE)**
-    *   **AISSCE (Grade 12)** — *90%*
-    *   **AISSE (Grade 10)** — *94%*
-
----
-
-### 💼 Experience & Leadership
-
-*   **Microsoft Innovations Club (MIC), VIT Chennai** — **AI/ML Co-Lead** *(2026 - Present)*
-    *   Orchestrate AI/ML workshops and technical initiatives for the student community.
-    *   Mentor students in modern development workflows, AI tooling, and project-building.
-    *   Direct technical planning and automate event execution tasks.
-    *   *AI/ML Member (2025 - 2026)* — Contributed to collaborative projects and learning sessions.
-*   **Linux User Group (LUG), VIT Chennai** — **Technical Member** *(2025 - 2026)*
-    *   Advocated open-source ecosystems and optimized terminal-based developer productivity workflows.
-*   **Hack Club, VIT Chennai** — **AI/ML Member** *(2025 - Present)*
-    *   Engaged in student-led development initiatives and collaborative coding activities.
-
----
-
-### 🛠️ Tech Stack
-
-<p align="left">
-  <strong>Languages:</strong><br/>
-  <a href="https://python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/></a>
-  <a href="https://isocpp.org"><img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/></a>
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"/></a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/></a>
-  <a href="https://godotengine.org"><img src="https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godot-engine&logoColor=white" alt="GDScript"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/></a>
-</p>
-
-<p align="left">
-  <strong>AI & Machine Learning:</strong><br/>
-  <a href="https://pytorch.org"><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/></a>
-  <a href="https://stable-baselines3.readthedocs.io"><img src="https://img.shields.io/badge/Stable_Baselines3-FF6F61?style=flat-square&logo=openai&logoColor=white" alt="Stable-Baselines3"/></a>
-  <a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/></a>
-</p>
-
-<p align="left">
-  <strong>Tools & Environments:</strong><br/>
-  <a href="https://www.linux.org"><img src="https://img.shields.io/badge/Linux_Arch-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Linux Arch"/></a>
-  <a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/></a>
-  <a href="https://neovim.io"><img src="https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="Neovim"/></a>
-  <a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code"/></a>
-  <a href="https://www.pygame.org"><img src="https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white" alt="Pygame"/></a>
-</p>
-
-<p align="left">
-  <strong>Core Areas:</strong><br/>
-  <code>Reinforcement Learning (PPO, SAC)</code> · <code>Systems Programming</code> · <code>OOP & DSA</code> · <code>Performance Optimization</code> · <code>Environment Design</code>
-</p>
-
----
-
-### 📂 Projects & Labs
-
-```bash
-anas@arfeen:~ $ tree --level 2 ~/projects/
-~/projects
-├── 🤖 autonomous-warehouse-rover [Python | PyTorch | Stable-Baselines3]
-│   ├── Navigation agent trained via Proximal Policy Optimization (PPO)
-│   ├── Curriculum learning strategies for complex warehouse sim layouts
-│   └── Custom simulation environment engineered using MVC architecture
-├── 🎵 musical-term [Python | Curses]
-│   └── Aesthetic terminal music player tailored for command-line workflows
-├── 📶 campus-signal-mapper [JavaScript | Cloudflare Workers | MapLibre]
-│   ├── Crowd-sourced mobile speeds for every building at VIT Chennai
-│   └── 3D campus map that still opens with no signal
-├── 📖 lumen-learn [TypeScript | React | Node.js]
-│   └── Adaptive literacy game for dyslexic learners
-├── 🌐 wikirace [JavaScript | Python]
-│   └── Race a friend or an AI bot from one Wikipedia article to another
-├── 🔤 ascii_cam [JavaScript | Python]
-│   └── Turns a camera or picture into text, in the browser or terminal
-├── 🎭 celeb-classifier [Python | PyTorch | ResNet50]
-│   └── AI-powered facial similarity matching app (GNU GPL v3)
-└── 🐍 snake-ai [Python | Pygame]
-    └── Automated Snake bot powered by A* and Greedy search algorithms
-```
-
-#### Detailed Breakdown:
-
-*   **🤖 Autonomous Warehouse Rover**
-    *   Engineered a reinforcement learning agent utilizing Proximal Policy Optimization (PPO) for autonomous navigation.
-    *   Implemented curriculum learning strategies to train the agent on increasingly complex warehouse layouts.
-    *   Developed a custom environment simulation and rendering system using MVC architecture from the ground up.
-*   **🎵 [MusicalTerm](https://github.com/Anasarfeen123/MusicalTerm)**
-    *   Developed an aesthetic terminal-based music player tailored for command-line focused workflows.
-*   **📶 [Campus Signal Mapper](https://github.com/Anasarfeen123/campus-signal-mapper)** ([open it](https://vitc-signal-map.mobius-api-monitor.workers.dev))
-    *   Shows which SIM works best in each building at VIT Chennai, using speed tests from students.
-    *   Runs on Cloudflare Workers with a 3D campus map, and saves the building but never an exact location.
-*   **📖 [Lumen](https://github.com/Anasarfeen123/lumen-learn)** ([open it](https://lumen-learn.onrender.com))
-    *   A literacy game for dyslexic learners that adapts as they play, with every word read aloud and no timers.
-*   **🌐 [Wikirace](https://github.com/Anasarfeen123/Wikirace)** ([play it](https://anasarfeen123.github.io/Wikirace/))
-    *   Get from one Wikipedia article to another by clicking links, against the clock, a friend or an AI bot.
-*   **🔤 [ascii_cam](https://github.com/Anasarfeen123/ascii_cam)** ([try it](https://anasarfeen123.github.io/ascii_cam/))
-    *   Turns your camera or any picture into text without uploading it.
-*   **🎭 [Celeb Classifier](https://github.com/Anasarfeen123/Celeb_Classifier)** ([try it](https://celebritylookalike.streamlit.app/))
-    *   Built a web app that finds your closest celebrity lookalikes using ResNet50.
-    *   Open-sourced the project under GNU GPL v3 to encourage community contributions and transparency.
-*   **🐍 [Snake, AI edition](https://github.com/Anasarfeen123/snake)**
-    *   Reconstructed the classic Snake game featuring an automated bot driven by Greedy and A* search algorithms.
-    *   Improved pathfinding efficiency for real-time decision-making in dynamic environments.
-
----
-
-### 🧠 Philosophy & Musings
-
-> 💡 *"If my code doesn't work… it's probably a race condition. Or the hardware. Mostly the hardware."* 🙃
-
-*   **Optimization First:** If it can be optimized, I will optimize it.
-*   **Overengineering Hobby:** If it can be overengineered… I probably already did.
-*   **Craftsmanship:** The best code is code you're proud of — not just code that runs.
-*   **Passion:** Love what you code. Code what you love.
-
----
-
-### ☕ Interests & Hobbyist Pursuits
-
-`Linux Customization` · `Terminal Ricing` · `Experimental Coding` · `Coffee Culture` · `Music` · `Story-Driven Games` · `Online Tech Communities`
-
----
-
-```bash
-anas@arfeen:~ $ ping -c 1 social.anas.arfeen
-```
-
-*   📧 **Email:** [codecrusader07@gmail.com](mailto:codecrusader07@gmail.com)
-*   💼 **LinkedIn:** [Anas Arfeen](https://www.linkedin.com/in/anas-arfeen-b94870366/)
-*   🌐 **GitHub:** [Anasarfeen123](https://github.com/Anasarfeen123)
-
-*If you've got a wild idea, a challenging problem, or want to chat about AI & systems, feel free to reach out. I'm probably already thinking about something similar!*
+If you have a strange idea or a hard problem, [email me](mailto:codecrusader07@gmail.com). *Love what you do, and overengineer it responsibly.*

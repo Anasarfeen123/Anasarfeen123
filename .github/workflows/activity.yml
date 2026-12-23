@@ -1,0 +1,37 @@
+name: Update activity graph
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/activity.py, .github/workflows/activity.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the graph
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out
+          python3 scripts/activity.py "$GITHUB_REPOSITORY_OWNER" out
+      # The output branch only ever holds the latest graph, so main stays free of daily commits.
+      - name: Publish to the output branch
+        run: |
+          cd out
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update activity graph"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" output
