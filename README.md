@@ -91,7 +91,7 @@ Battle Blue, a Pokémon rival who plans his own moves and trash-talks you with h
 
 ## Background
 
-- **Microsoft Innovations Club, VIT Chennai:** AI/ML Co-Lead since 2026, member from 2025. I run workshops, mentor students and built the club's [AI/ML learning hub](https://github.com/Anasarfeen123/AI_Hub).
+- **Microsoft Innovations Club, VIT Chennai:** AI/ML Co-Lead since 2026, member from 2025. I run workshops, mentor students and helped build the club's [AI/ML learning hub](https://github.com/Anasarfeen123/AI_Hub).
 - **Hack Club, VIT Chennai:** AI/ML member since 2025.
 - **Linux User Group, VIT Chennai:** technical member, 2025 to 2026.
 - **B.Tech in Computer Science and Engineering**, VIT Chennai, 2025 to 2029.
